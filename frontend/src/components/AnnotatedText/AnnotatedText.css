@@ -1,0 +1,22 @@
+.annotated-text {
+  padding: 1.5rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  line-height: 1.8;
+  font-size: 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  margin-bottom: 1.5rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.sentence {
+  cursor: help;
+  transition: filter 0.2s;
+  padding: 2px 0;
+}
+
+.sentence:hover {
+  filter: brightness(0.95);
+}
